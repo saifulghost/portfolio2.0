@@ -74,7 +74,7 @@ const projects = [
         id: 1,
         title: "Aplikasi E-Commerce Muslim",
         category: "mobile",
-        image: "assets/images/project1.png",
+        image: "project1.png",
         description: "Mobile app untuk jual beli produk muslim menggunakan Flutter & Firebase",
         technologies: ["Flutter", "Firebase", "Android", "iOS"]
     },
@@ -84,7 +84,7 @@ const projects = [
         id: 2,
         title: "Sistem POS Restoran",
         category: "desktop",
-        image: "assets/images/project2.png",
+        image: "project2.png",
         description: "Point of Sale system untuk restoran dengan laporan jualan menggunakan Java",
         technologies: ["Java", "MySQL", "NetBeans", "JasperReports"]
     },
@@ -94,7 +94,7 @@ const projects = [
         id: 3,
         title: "Sistem Tempahan Hotel",
         category: "web",
-        image: "assets/images/project3.png",
+        image: "project3.png",
         description: "Website tempahan bilik hotel dengan sistem pembayaran online",
         technologies: ["PHP", "MySQL", "Bootstrap", "AJAX"]
     }
@@ -233,4 +233,5 @@ style.textContent = `
         width: 100%;
     }
 `;
+
 document.head.appendChild(style);
